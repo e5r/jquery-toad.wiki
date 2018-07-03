@@ -9,9 +9,9 @@
 
 
 <!-- Links -->
-[HOME]: Home.md "Home"
-[QUICKSTART]: Quick-Start.md "Início rápido"
-[FUNDAMENTALS]: Fundamentals.md "Conceitos fundamentais"
-[MVC]: MVC.md "O padrão MVC"
-[COMPONENTS]: Components.md "Componentes"
-[UTILS]: Utils.md "Utilitários"
+[HOME]: Home "Home"
+[QUICKSTART]: Quick-Start "Início rápido"
+[FUNDAMENTALS]: Fundamentals "Conceitos fundamentais"
+[MVC]: MVC "O padrão MVC"
+[COMPONENTS]: Components "Componentes"
+[UTILS]: Utils "Utilitários"
