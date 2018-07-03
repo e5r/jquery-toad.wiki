@@ -1,6 +1,6 @@
 # jQuery TOAD
 
-jQuery TOAD (**T** he **O** ld **A** nd **D** ear) é, antes de mais nada, meu tributo ao
+jQuery TOAD (**T**he **O**ld **A**nd **D**ear) é, antes de mais nada, meu tributo ao
 __velho e querido jQuery__.
 
 Durante muitos anos essa maravilhosa biblioteca tem servido e contribuído para a popularização e evolução da Internet. Sem nenhuma dúvida contribuiu para a criação de inúmeros padrões que estão disponíveis hoje em todos os navegadores web, e é inclusive difícil você achar algum site ou sistema web que não a utilize _(Tem dúvidas? Pressione F12 no seu navegador agora e digite `$` pra ver o que acontece)_. Sem contar os inúmeros _plugins_ espalhados por toda web que nos ajudam a tocar nosso "dia-a-dia".
