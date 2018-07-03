@@ -1,0 +1,4 @@
+Utilitários
+===========
+
+> TODO: Explicar utilitários!

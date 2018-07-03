@@ -1,0 +1,4 @@
+Componentes
+===========
+
+> TODO: Explicar componentes!
