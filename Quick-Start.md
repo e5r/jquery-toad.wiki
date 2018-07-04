@@ -189,9 +189,9 @@ SIGF.namespace(...)
 
 Entenda que `MYAPP` é o seu módulo principal de aplicação, e dentro deste módulo estarão vários outros módulos (submódulos) que você construirá de acordo com sua necessidade, para abrigar suas várias peças de software, e para isso você usará espaços de nomes para manter tudo catalogado e organizado.
 
-No nosso exemplo, criamos um espaço de nome chamado `controllers` e nele abrigamos o controllador de nossa página. Com isso já garantimos que nada irá vazar para a `window` ou outro escopo exterior.
+No nosso exemplo, criamos um espaço de nomes chamado `controllers` e nele abrigamos o controllador de nossa página. Com isso já garantimos que nada irá vazar para a `window` ou outro escopo exterior.
 
-O controlador em si é uma função [JavaScript][JAVASCRIPT] construtora padrão, e dentro dela nós criamos uma variável chamada `message` que contém a mensagem que desejamos exibir. Também definimos dois métodos públicos, `this.onClickMessage` e `this.onClickH1` que por sua vez são referenciados na nossa visão, lembra:
+O controlador em si é uma função [JavaScript][JAVASCRIPT] construtora padrão, e dentro dela nós criamos uma variável privada chamada `message` que contém a mensagem que desejamos exibir. Também definimos dois métodos públicos, `this.onClickMessage` e `this.onClickH1` que por sua vez são referenciados na nossa visão, lembra:
 
 ```html
 <button data-events="click=>onClickMessage">Diga olá por alerta!</button>
@@ -204,9 +204,9 @@ Aqui o importante é saber que o método precisa ser público para que [jQuery T
 
 O código de cada método em nossa _controller_ é [JavaScript][JAVASCRIPT] puro ou [jQuery][JQUERY] puro e não precisa de maiores explicações.
 
-O que temos de diferente ainda são somente a [linha `2`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L2) do arquivo `my-controller.js`, que usa o recurso `MYAPP.import('@')` do [jQuery TOAD][TOAD] para acessar os módulos de nossa aplicação.
+O que temos de diferente ainda são somente a [linha `2`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L2) do arquivo `my-controller.js`, que usa o recurso **`import`** do [jQuery TOAD][TOAD] para acessar os módulos de nossa aplicação.
 
-Aqui no caso estamos acessando os objetos do espaço de nome `@`, que é um espaço reservado para recursos da [jQuery TOAD][TOAD], nesse caso utilizamos o recurso `Controller` mais abaixo nas [linhas de `16` a `19`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L16-L19) pra registrar nossa controller, chamada de `my` e vinculada ao objeto `MyController`:
+Aqui no caso estamos acessando os objetos do espaço de nomes `@`, que é um espaço reservado para recursos da [jQuery TOAD][TOAD], neste caso utilizamos o método `Controller` mais abaixo nas [linhas de `16` a `19`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L16-L19) pra registrar nossa controller, chamada de `my` e vinculada ao objeto `MyController`:
 
 ```js
 register.Controller({
@@ -222,9 +222,13 @@ Então de dentro de `controllers`, caso precise acessar objetos de `utils` você
 var utils = MYAPP.import('utils');
 ```
 
-Daí é só utilizar o conteúdo de `utils`. É claro que ainda falta falar sobre **import/exports**, mas trataremos disso em outro tutorial.
+Daí é só você utilizar o conteúdo de `utils`. É claro que ainda falta falar sobre **import/exports**, mas trataremos disso em outro tutorial.
 
 # Concluindo
+
+Mesmo sendo um exemplo de código tão pequeno, serviu para explanarmos sobre nossa proposta de como podemos desenvolver aplicações [jQuery][JQUERY] de uma forma padronizada, e aplicando boas práticas que nos fazem tanto bem. Se você investir um pouco de tempo estudando essa nossa proposta, verá que pode aplicá-la imediatamente em seus projetos que usam pura e exclusivamente [jQuery][JQUERY] e [JavaScript][JAVASCRIPT].
+
+Também me arrisco a dizer, que com esse investimento de tempo pra ler essa documentação por inteiro talvez te convença a ponderar melhor sobre a necessidade de ter que usar alguma abordagem [SPA][SPA] em todos os seus projetos. Talvez o **"velho e querido jQuery"** já seja mais do que suficiente.
 
 Em suma o que queremos propor com [jQuery TOAD][TOAD] é um padrão para desenvolver aplicações puramente [JavaScript][JAVASCRIPT] e [jQuery][JQUERY] seguindo essas simples regras:
 
@@ -248,3 +252,4 @@ Sua opinião também é muito bem vinda, seja para comentar sobre os vários err
 [MVC]: MVC "Artigo sobrre MVC"
 [SEMANTIC]: https://en.wikipedia.org/wiki/Semantic_HTML
 [DATAATTRIBUTE]: https://developer.mozilla.org/pt-BR/docs/Web/Guide/HTML/Using_data_attributes
+[SPA]: https://pt.wikipedia.org/wiki/Aplicativo_de_p%C3%A1gina_%C3%BAnica
