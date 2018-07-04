@@ -139,20 +139,20 @@ Muitos de nós já estamos acostumados a fazer isso usando a propriedade `id`, o
 <h1 id="message"></h1>
 ```
 
-Outros ainda usam uma classe [CSS][CSS], o que ficaria assim:
+Outros ainda usam uma classe, o que ficaria assim:
 
 ```html
 <h1 class="message"></h1>
 ```
 
-Na verdade, já que estamos falando de semântica, o ideal aqui seria usar a propriedade `id` para tal, ao invés de `data-id`. Mais tarde em outro tutorial estaremos vendo porque usar `id` não é o ideal, e por agora já vamos acostumando com essa sintaxe.
+> Na verdade, já que estamos falando de semântica, o ideal aqui seria usar a propriedade `id` para tal, ao invés de `data-id`. Mais tarde em outro tutorial estaremos vendo porque usar `id` não é o ideal, por agora só peço que entenda que `data-id="message"` é a nossa forma de marcar um elemento para identificá-lo mais tarde.
 
-O não tão ideal seria usar a propriedade `class`, que apesar de servir para identificação, nós a usamos muito mais para identificar via [CSS][CSS], então deixamos assim:
+O não tão ideal seria usar a propriedade `class`, que apesar de servir para identificação, ou seja para classificar elementos, nós a usamos muito mais para identificar elementos para uso em estilos [CSS][CSS], então deixamos assim:
 
 * Quando temos um `class="message"` podemos inferir que isso identifica um elemento para fins de apresentação;
 * Quando temos um `data-id="message"` podemos inferir que isso identifica um elemento para fins de controle de aplicação;
 
-Com isso deixamos claro que _"uma coisa é uma coisa"_ e _"outra coisa é outra coisa"_.
+Com isso deixamos claro que _"uma coisa é uma coisa"_ e _"outra coisa é outra coisa"_. E o mais importante é que isso não infringe as regras de semântica do [HTML][SEMANTIC], porque o atributo [*`data-*`*][DATAATTRIBUTE] está aí justamente para acoplar dados personalizados a nossos elementos, só o que estamos fazendo é usando-os para o que são feitos.
 
 ## 4. Modularize
 
@@ -246,3 +246,5 @@ Sua opinião também é muito bem vinda, seja para comentar sobre os vários err
 [HTML]: https://developer.mozilla.org/pt-BR/docs/Web/HTML
 [CSS]: https://developer.mozilla.org/pt-BR/docs/Web/CSS
 [MVC]: MVC "Artigo sobrre MVC"
+[SEMANTIC]: https://en.wikipedia.org/wiki/Semantic_HTML
+[DATAATTRIBUTE]: https://developer.mozilla.org/pt-BR/docs/Web/Guide/HTML/Using_data_attributes
