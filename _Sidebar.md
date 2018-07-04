@@ -1,7 +1,7 @@
 # Documentação
 
 * [Home][HOME]
-* [Início rápido][QUICKSTART]
+* [Guia de início rápido][QUICKSTART]
 * [Conceitos fundamentais][FUNDAMENTALS]
 * [O padrão MVC][MVC]
 * [Componentes][COMPONENTS]
@@ -10,7 +10,7 @@
 
 <!-- Links -->
 [HOME]: Home "Home"
-[QUICKSTART]: Quick-Start "Início rápido"
+[QUICKSTART]: Quick-Start "Guia de início rápido"
 [FUNDAMENTALS]: Fundamentals "Conceitos fundamentais"
 [MVC]: MVC "O padrão MVC"
 [COMPONENTS]: Components "Componentes"
