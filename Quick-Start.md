@@ -16,7 +16,7 @@ Crie um arquivo `index.html` com o seguinte conteúdo:
 <html>
 <head>
   <script type="text/javascript">
-    __TOAD__ = 'MYAPP'
+    var __TOAD__ = 'MYAPP'
   </script>
 </head>
 <body data-controller="my">
@@ -38,26 +38,21 @@ Crie também um arquivo `my-controller.js` com o seguinte conteúdo:
 
 ```js
 MYAPP.namespace('myapp', function () {
-    var $ = MYAPP.$jq,
-        Controller = MYAPP.require('@').Controller;
+    var register = MYAPP.require('@').Controller;
 
     function MyController() {
-        this.message = 'Olá mundo jQuery TOAD!'
-    };
+        var message = 'Olá mundo jQuery TOAD!'
+    
+        this.onClickMessage = function () {
+            alert(message);
+        }
 
-    MyController.prototype.onClickMessage = function () {
-        var ctrl = $(this).controller();
-
-        alert(ctrl.message);
+        this.onClickH1 = function () {
+            $('h1').text(message);
+        }
     }
 
-    MyController.prototype.onClickH1 = function () {
-        var ctrl = $(this).controller();
-
-        $('h1').text(ctrl.message);
-    }
-
-    Controller({
+    register({
         name: 'my',
         ctor: MyController
     });
