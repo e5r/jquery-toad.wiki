@@ -45,3 +45,15 @@ Aqui ficarão nossos utilitários.
 O arquivo [JavaScript][JAVASCRIPT] de inicialização de sua aplicação. Mais à frente você verá que isso não é obrigatório, mas é sempre bom ter um ponto de inicialização, e se você precisar, esse será o recomendado.
 
 > TODO: Terminar
+
+<!-- Links -->
+[JQUERY]: https://jquery.com "jQuery"
+[TOAD]: https://github.com/e5r/jquery-toad "jQuery TOAD"
+[MANUTENIBILIDADE]: https://pt.wikipedia.org/wiki/Manutenibilidade
+[FRONTBACKEND]: https://pt.wikipedia.org/wiki/Front-end_e_back-end
+[JAVASCRIPT]: https://developer.mozilla.org/pt-BR/docs/Web/JavaScript
+[SPA]: https://pt.wikipedia.org/wiki/Aplicativo_de_p%C3%A1gina_%C3%BAnica
+[ANGULAR]: https://angular.io
+[ANGULARJS]: https://angularjs.org/
+[EMBER]: https://www.emberjs.com/
+[VUEJS]: https://vuejs.org/
