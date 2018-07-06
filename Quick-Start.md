@@ -47,7 +47,7 @@ Crie também um arquivo `my-controller.js` com o seguinte conteúdo:
 
 ```js
 MYAPP.namespace('controllers', function () {
-    var register = MYAPP.import('@');
+    var register = MYAPP.import('@registerController');
 
     function MyController() {
         var message = 'Olá mundo jQuery TOAD!';
@@ -61,7 +61,7 @@ MYAPP.namespace('controllers', function () {
         }
     }
 
-    register.Controller({
+    register({
         name: 'my',
         ctor: MyController
     });
@@ -209,7 +209,7 @@ O que temos de diferente ainda são somente a [linha `2`](https://github.com/e5r
 Aqui no caso estamos acessando os objetos do espaço de nomes `@`, que é um espaço reservado para recursos da [jQuery TOAD][TOAD], neste caso utilizamos o método `Controller` mais abaixo nas [linhas de `16` a `19`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L16-L19) pra registrar nossa controller, chamada de `my` e vinculada ao objeto `MyController`:
 
 ```js
-register.Controller({
+register({
     name: 'my',
     ctor: MyController
 });
