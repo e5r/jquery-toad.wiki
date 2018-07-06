@@ -1,7 +1,10 @@
-# Documentação
-
+# Páginas
 * [Home][HOME]
+
+# Tutoriais
 * [Guia de início rápido][QUICKSTART]
+
+# Conceitos
 * [Conceitos fundamentais][FUNDAMENTALS]
 * [O padrão MVC][MVC]
 * [Componentes][COMPONENTS]
