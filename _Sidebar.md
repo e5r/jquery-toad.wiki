@@ -7,6 +7,7 @@
 # Conceitos
 * [Conceitos fundamentais][FUNDAMENTALS]
   - [A variável \_\_TOAD\_\_][TOADVAR]
+  - [Modularização][MODULES]
 * [O padrão MVC][MVC]
 * [Componentes][COMPONENTS]
 * [Utilitários][UTILS]
@@ -21,3 +22,4 @@
 [UTILS]: Utils "Utilitários"
 
 [TOADVAR]: TOADVAR
+[MODULES]: MODULES
