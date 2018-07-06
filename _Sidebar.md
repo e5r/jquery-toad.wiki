@@ -20,4 +20,4 @@
 [COMPONENTS]: Components "Componentes"
 [UTILS]: Utils "Utilitários"
 
-[TOADVAR]: fundamentals/TOADVAR
+[TOADVAR]: TOADVAR
