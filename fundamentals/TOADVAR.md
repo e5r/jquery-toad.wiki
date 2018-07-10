@@ -33,7 +33,7 @@ Como resultado, nós temos uma forma bem simples pra desenvolver nossa aplicaç�
 **Um exemplo:** Caso você queira acessar um utilitário que a própria _jQuery TOAD_ disponibiliza como a função `setPageTitle` (que define o título da página) ou um outro utilitário que você mesmo definiu, você fará isso da mesma forma:
 
 ```js
-var utils = MYAPP.import('utils');
+var utils = MYAPP.require('utils');
 
 utils.setPageTitle('');
 utils.myMethod();

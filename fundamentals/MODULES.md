@@ -188,17 +188,17 @@ E5R.namespace('app/utils', function(exports){
 
 Agora você já tem um módulo de utilitários da aplicação no espaço de nomes `app/utils`, e ele conta com uma variável `DEFAULT_MESSAGE` e também um método `showAlert` que exibe uma mensagem com o `alert` padrão do navegador.
 
-### import
+### require
 
 Agora que já conseguimos criar nossos módulos em espaços de nomes distintos, só precisamos aprender a reutilizar esses objetos que exportamos em outros lugares.
 
-E é aí que entra a segunda ferramenta, o utilitário `import`. Com essa ferramenta você carrega os objetos de um espaço de nomes para então poder usá-los.
+E é aí que entra a segunda ferramenta, o utilitário `require`. Com essa ferramenta você carrega os objetos de um espaço de nomes para então poder usá-los.
 
 ```js
 /**
  * @param {string} namespace - Nome do espaço de nomes
  */
-E5R.import = function(namespace){};
+E5R.require = function(namespace){};
 ```
 
 Exemplo:
@@ -207,7 +207,7 @@ Exemplo:
 E5R.namespace('app/ui', function(exports){
     "use strict";
 
-    var utils = E5R.import('app/utils'),
+    var utils = E5R.require('app/utils'),
         message = utils.DEFAULT_MESSAGE.replace('{name}', 'world');
 
     utils.showAlert(message);
@@ -250,7 +250,7 @@ Agora você tem 2 (dois) arquivos definindo cada um o seu próprio utilitário. 
 E5R.namespace('app/ui', function(exports){
     "use strict";
 
-    var utils = E5R.import('app/utils'),
+    var utils = E5R.require('app/utils'),
         message = utils.DEFAULT_MESSAGE.replace('{name}', 'world');
 
     utils.showAlert(message);
@@ -258,7 +258,7 @@ E5R.namespace('app/ui', function(exports){
 });
 ```
 
-Observe que agora você terá a mensagem sendo exibida tanto no `alert` do navegador, quanto no `console` do mesmo, e isso ficou transparente para o uso no módulo `app/ui`, porque no final o que importa é o `namespace`.
+Observe que agora você terá a mensagem sendo exibida tanto no `alert` do navegador, quanto no `console` do mesmo, e isso ficou transparente para o uso no módulo `app/ui`, porque no final o que requirea é o `namespace`.
 
 ## Concluindo
 
@@ -266,7 +266,7 @@ A biblioteca _jQuery TOAD_ te ajuda com **reaproveitamento**, **segurança**, **
 
 * namespace
 * exports
-* import
+* require
 
 E como nossa proposta não é somente o código da biblioteca em si, mas também essa documentação, aproveitamos para recomendar mais duas coisas nessa seção de modularização:
 

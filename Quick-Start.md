@@ -47,7 +47,7 @@ Crie também um arquivo `my-controller.js` com o seguinte conteúdo:
 
 ```js
 MYAPP.namespace('controllers', function () {
-    var register = MYAPP.import('@registerController');
+    var register = MYAPP.require('@registerController');
 
     function MyController() {
         var message = 'Olá mundo jQuery TOAD!';
@@ -204,7 +204,7 @@ Aqui o importante é saber que o método precisa ser público para que [jQuery T
 
 O código de cada método em nossa _controller_ é [JavaScript][JAVASCRIPT] puro ou [jQuery][JQUERY] puro e não precisa de maiores explicações.
 
-O que temos de diferente ainda são somente a [linha `2`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L2) do arquivo `my-controller.js`, que usa o recurso **`import`** do [jQuery TOAD][TOAD] para acessar os módulos de nossa aplicação.
+O que temos de diferente ainda são somente a [linha `2`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L2) do arquivo `my-controller.js`, que usa o recurso **`require`** do [jQuery TOAD][TOAD] para acessar os módulos de nossa aplicação.
 
 Aqui no caso estamos acessando os objetos do espaço de nomes `@`, que é um espaço reservado para recursos da [jQuery TOAD][TOAD], neste caso utilizamos o método `Controller` mais abaixo nas [linhas de `16` a `19`](https://github.com/e5r/jquery-toad/blob/master/samples/tutorial/quickstart/my-controller.js#L16-L19) pra registrar nossa controller, chamada de `my` e vinculada ao objeto `MyController`:
 
@@ -219,10 +219,10 @@ Mas você seguirá a mesma lógica sempre que precisar acessar os objetos entre 
 Então de dentro de `controllers`, caso precise acessar objetos de `utils` você usaria algo como:
 
 ```js
-var utils = MYAPP.import('utils');
+var utils = MYAPP.require('utils');
 ```
 
-Daí é só você utilizar o conteúdo de `utils`. É claro que ainda falta falar sobre **import/exports**, mas trataremos disso em outro tutorial.
+Daí é só você utilizar o conteúdo de `utils`. É claro que ainda falta falar sobre **require/exports**, mas trataremos disso em outro tutorial.
 
 # Concluindo
 
